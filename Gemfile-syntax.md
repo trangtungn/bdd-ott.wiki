@@ -1,4 +1,4 @@
-# [Gemfile syntax](https://bundler.io/guides/gemfile.html)
+[Gemfile syntax](https://bundler.io/guides/gemfile.html)
 
       + `source`
 
