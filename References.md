@@ -1,0 +1,7 @@
+- [Intro RSpec and Capybara testing](https://rubyyagi.com/intro-rspec-capybara-testing/)
+- [Cucumber](https://medium.com/@enikozsoldos93/cucumber-in-ruby-on-rails-1a4c2561ae54)
+- [Rails Functional Testing](https://guides.rubyonrails.org/testing.html#functional-tests-for-your-controllers)
+- [Rails Integration Testing](https://guides.rubyonrails.org/testing.html#integration-testing)
+- [Rails System Testing](https://guides.rubyonrails.org/testing.html#system-testing)
+- [Mocking with RSpec: Doubles and Expectations](https://semaphoreci.com/community/tutorials/mocking-with-rspec-doubles-and-expectations)
+- [Integration Testing Ruby on Rails with Minitest and Capybara](https://semaphoreci.com/community/tutorials/integration-testing-ruby-on-rails-with-minitest-and-capybara#what-is-integration-testing)
